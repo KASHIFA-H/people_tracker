@@ -1,0 +1,32 @@
+{
+  "zones": {
+    "North_Corridor": {
+      "unique_visitors": 5,
+      "avg_dwell_seconds": 1.61,
+      "peak_occupancy": 3,
+      "peak_timestamp_s": 12.72
+    },
+    "West_Gathering": {
+      "unique_visitors": 7,
+      "avg_dwell_seconds": 4.28,
+      "peak_occupancy": 4,
+      "peak_timestamp_s": 4.8
+    },
+    "Central_Plaza": {
+      "unique_visitors": 7,
+      "avg_dwell_seconds": 5.75,
+      "peak_occupancy": 4,
+      "peak_timestamp_s": 2.76
+    },
+    "East_Transit": {
+      "unique_visitors": 9,
+      "avg_dwell_seconds": 2.46,
+      "peak_occupancy": 3,
+      "peak_timestamp_s": 2.16
+    }
+  },
+  "global": {
+    "total_unique_people": 16,
+    "id_switches": 11
+  }
+}
